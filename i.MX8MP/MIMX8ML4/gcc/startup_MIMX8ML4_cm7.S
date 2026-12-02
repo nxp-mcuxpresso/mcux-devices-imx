@@ -1348,7 +1348,7 @@ CAAM_IRQ1_IRQHandler:
     .weak FlexSPI_IRQHandler
     .type FlexSPI_IRQHandler, %function
 FlexSPI_IRQHandler:
-    ldr   r0,=FlexSPI_DriverIRQHandler
+    ldr   r0,=FLEXSPI_DriverIRQHandler
     bx    r0
     .size FlexSPI_IRQHandler, . - FlexSPI_IRQHandler
 
@@ -1886,7 +1886,7 @@ MECC_S_ERR_IRQHandler:
     def_irq_handler    SJC_DriverIRQHandler
     def_irq_handler    CAAM_IRQ0_DriverIRQHandler
     def_irq_handler    CAAM_IRQ1_DriverIRQHandler
-    def_irq_handler    FlexSPI_DriverIRQHandler
+    def_irq_handler    FLEXSPI_DriverIRQHandler
     def_irq_handler    TZASC_DriverIRQHandler
     def_irq_handler    PDM_EVENT_DriverIRQHandler
     def_irq_handler    PDM_ERROR_DriverIRQHandler
