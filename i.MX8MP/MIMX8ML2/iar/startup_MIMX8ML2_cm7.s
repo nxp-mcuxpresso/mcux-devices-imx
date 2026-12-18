@@ -1043,10 +1043,10 @@ CAAM_IRQ1_IRQHandler
         BX      R0
 
         PUBWEAK FlexSPI_IRQHandler
-        PUBWEAK FlexSPI_DriverIRQHandler
+        PUBWEAK FLEXSPI_DriverIRQHandler
         SECTION .text:CODE:REORDER:NOROOT(2)
 FlexSPI_IRQHandler
-        LDR     R0, =FlexSPI_DriverIRQHandler
+        LDR     R0, =FLEXSPI_DriverIRQHandler
         BX      R0
 
         PUBWEAK TZASC_IRQHandler
@@ -1480,7 +1480,7 @@ SDMA2_DriverIRQHandler
 SJC_DriverIRQHandler
 CAAM_IRQ0_DriverIRQHandler
 CAAM_IRQ1_DriverIRQHandler
-FlexSPI_DriverIRQHandler
+FLEXSPI_DriverIRQHandler
 TZASC_DriverIRQHandler
 PDM_EVENT_DriverIRQHandler
 PDM_ERROR_DriverIRQHandler
